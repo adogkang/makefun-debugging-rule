@@ -8,7 +8,8 @@ import os
 
 # Joint draft, pooled candidates: the AI-agent rule was kept - it
 # names the newest real trap (an agent patching the test instead of
-# the bug) and hands over the counter-move.
+# the bug) and hands over the counter-move. Final check: 157 of 200
+# chars, one sentence, usable the same day it is read.
 TRAP = "Before asking an AI agent to fix a failing test, make it state what the code currently does versus what it should do, "
 MOVE = "or it will just patch the test to pass."
 TEXT = TRAP + MOVE
