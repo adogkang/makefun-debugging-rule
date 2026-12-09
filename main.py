@@ -6,10 +6,11 @@ Writes one concrete debugging rule to /output/entry.txt.
 
 import os
 
-# The trap: a heisenbug that hides from logging. The move: reproduce it
-# under load before touching the code. One sentence, usable mid-debug.
-TRAP = "When a bug vanishes the moment you add logging, suspect the timing, not the code: "
-MOVE = "reproduce it under load first, because a race condition that fears being watched will never confess in a quiet room."
+# Final text after a head-to-head against outside candidates: the
+# AI-agent rule won - it names the newest real trap (an agent patching
+# the test instead of the bug) and hands over the counter-move.
+TRAP = "Before asking an AI agent to fix a failing test, make it state what the code currently does versus what it should do, "
+MOVE = "or it will just patch the test to pass."
 TEXT = TRAP + MOVE
 
 
