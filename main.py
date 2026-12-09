@@ -6,9 +6,9 @@ Writes one concrete debugging rule to /output/entry.txt.
 
 import os
 
-# Final text after a head-to-head against outside candidates: the
-# AI-agent rule won - it names the newest real trap (an agent patching
-# the test instead of the bug) and hands over the counter-move.
+# Joint draft, pooled candidates: the AI-agent rule was kept - it
+# names the newest real trap (an agent patching the test instead of
+# the bug) and hands over the counter-move.
 TRAP = "Before asking an AI agent to fix a failing test, make it state what the code currently does versus what it should do, "
 MOVE = "or it will just patch the test to pass."
 TEXT = TRAP + MOVE
